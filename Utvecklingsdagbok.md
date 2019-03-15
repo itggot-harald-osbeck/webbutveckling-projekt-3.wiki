@@ -1,9 +1,12 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 2019-03-14
+
 Vad gick bra?
 Började skriva på min mobile startsida och blev nästan klar. Implementerade mina menyer för "Products" och "About Us" på startsidan för mobil. Gjorde med hjälp av David i javascript så att när man klickade på en meny så stängdes den andra ned. Ändrade min skiss och design så att loggan och företagsnamnet fyllde ut hela sidan istället för att det fanns en gutter på sidorna. 
+
 Vad gick sämre?
 Hann inte klart med startsidan vilket jag hade önskat att jag skulle hinna med. Kom inte på eller la inte till något färgtema förutom svart och vitt i min design. 
+
 Vad ska jag göra nästa gång?
 Fortsätta på mobile startsidan och börja på sidan för produkterna och den sidan för individuella produkter. Lägga till färger/färgtema komma på vilka färger jag vill ha. 
 
