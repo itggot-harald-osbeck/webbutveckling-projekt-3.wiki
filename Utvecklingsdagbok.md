@@ -3,7 +3,6 @@ Welcome to the webbutveckling-projekt-3 wiki!
 2019-03-21
 
 Vad gick bra?
-
 La till en sökbar där man kan skriva, dock inte göra något med texten, knappen är en button fast gör inget. Kanske ska göra så att när man klickar på knappen kommer det upp en söksida med "inga resultat hittades", eller en popup där jag säger att sökfunktion inte funkar än och clearar textrutan. 
 
 Vad gick sämre?
