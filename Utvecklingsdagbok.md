@@ -1,20 +1,27 @@
 Welcome to the webbutveckling-projekt-3 wiki!
+2019-03-21
+
 2019-03-14
 
 Vad gick bra?
+
 Började skriva på min mobile startsida och blev nästan klar. Implementerade mina menyer för "Products" och "About Us" på startsidan för mobil. Gjorde med hjälp av David i javascript så att när man klickade på en meny så stängdes den andra ned. Ändrade min skiss och design så att loggan och företagsnamnet fyllde ut hela sidan istället för att det fanns en gutter på sidorna. 
 
 Vad gick sämre?
+
 Hann inte klart med startsidan vilket jag hade önskat att jag skulle hinna med. Kom inte på eller la inte till något färgtema förutom svart och vitt i min design. 
 
 Vad ska jag göra nästa gång?
+
 Fortsätta på mobile startsidan och börja på sidan för produkterna och den sidan för individuella produkter. Lägga till färger/färgtema komma på vilka färger jag vill ha. 
 
 2019-03-07
 Vad gick bra?
+
 Jag gjorde klart xd skisser för hemsidan, de olika skisserna var för startsidan, en produktsida, och en sida för en lista av produkter. Jag gjorde dessa både för mobil och desktop. När jag gjorde startsidan för desktop så ville jag först ha min sökrutan till höger om rubriken "The Yeet Company", dock så ändrade jag mig och reviderade min design då jag insåg att det skulle vara svårare att implementera på min hemsida då jag skulle behöva skapa ny plats för den och flytta på den, sökrutan ligger nu istället i menyn bredvid samma element som den gör i mobilsidan. 
 
 Vad gick sämre?
+
 Jag önskade att jag skulle börja skapa och skriva kod till hemsidan. Problem med min design och skisser är att jag endast har svartvitt i min design vilket är tråkigt och inte ser jättebra ut, jag önskar att jag hade hittat och implementerat ett färgtema.
 
 Vad ska du göra nästa gång?
