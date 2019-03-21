@@ -3,6 +3,7 @@ Welcome to the webbutveckling-projekt-3 wiki!
 2019-03-21
 
 Vad gick bra?
+
 La till en sökbar där man kan skriva, dock inte göra något med texten, knappen är en button fast gör inget. Kanske ska göra så att när man klickar på knappen kommer det upp en söksida med "inga resultat hittades", eller en popup där jag säger att sökfunktion inte funkar än och clearar textrutan. 
 
 Vad gick sämre?
@@ -14,6 +15,7 @@ Vad ska jag göra nästa gång?
 Börja skapa en produktsida där jag kan lägga produkter. Också skapa en till sida där produkter visas. Lägga till färg till min hemsida. 
 
 2019-03-14
+
 
 Vad gick bra?
 
@@ -27,7 +29,9 @@ Vad ska jag göra nästa gång?
 
 Fortsätta på mobile startsidan och börja på sidan för produkterna och den sidan för individuella produkter. Lägga till färger/färgtema komma på vilka färger jag vill ha. 
 
+
 2019-03-07
+
 Vad gick bra?
 
 Jag gjorde klart xd skisser för hemsidan, de olika skisserna var för startsidan, en produktsida, och en sida för en lista av produkter. Jag gjorde dessa både för mobil och desktop. När jag gjorde startsidan för desktop så ville jag först ha min sökrutan till höger om rubriken "The Yeet Company", dock så ändrade jag mig och reviderade min design då jag insåg att det skulle vara svårare att implementera på min hemsida då jag skulle behöva skapa ny plats för den och flytta på den, sökrutan ligger nu istället i menyn bredvid samma element som den gör i mobilsidan. 
