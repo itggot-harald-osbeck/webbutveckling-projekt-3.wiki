@@ -1,4 +1,17 @@
 Welcome to the webbutveckling-projekt-3 wiki!
+2019-03-28
+
+Vad gick bra?
+
+Skapade och gjorde klart produktsidan för produkter, skapade sidan för lista av produkter.
+
+Vad gick sämre?
+
+Föröskte ändra hur produkterna visades på förstasidan vilket jag inte blev klar med, ser dåligt ut men kommer bli bättre än hur det var innan. 
+
+Vad ska jag göra nästa gång?
+
+Fortsätta utbygga sidorna och göra klart dem. Göra en kundvagnssida. 
 
 2019-03-21
 
