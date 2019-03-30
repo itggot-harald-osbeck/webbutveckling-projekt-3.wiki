@@ -1,5 +1,13 @@
 Welcome to the webbutveckling-projekt-3 wiki!
 
+2019-03-30
+Vad gick bra?
+Jag la till ett färgtema, jag reviderade mina skisser och la till en bakgrundsfärg för nästan hela hemsidan. 
+
+Vad gick sämre?
+Jag gjorde detta arbete på dagen efter och vet inte läraren kommer bedöma det :). Hade också glömt att lägga till min skiss i mina filer så gjorde det nu efter deadline :). 
+Vad ska du göra nästa gång?
+Ingenting, projektet är klart. 
 
 2019-03-28
 
