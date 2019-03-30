@@ -2,7 +2,7 @@ Welcome to the webbutveckling-projekt-3 wiki!
 
 2019-03-30
 Vad gick bra?
-Jag la till ett färgtema, jag reviderade mina skisser och la till en bakgrundsfärg för nästan hela hemsidan. 
+Jag la till ett färgtema, jag reviderade mina skisser och la till en bakgrundsfärg för nästan hela hemsidan. Den loggan som jag hade använt som en place-holder bytte jag till en egenritad logga, optimerade loggan i två versioner, en för pc och en för mobil. Place-holdern var copyrightad vilket var anledningen jag bytte då jag inte legalt kunde använda den. 
 
 Vad gick sämre?
 Jag gjorde detta arbete på dagen efter och vet inte läraren kommer bedöma det :). Hade också glömt att lägga till min skiss i mina filer så gjorde det nu efter deadline :). 
